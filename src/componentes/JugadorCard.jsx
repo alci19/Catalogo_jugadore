@@ -2,7 +2,8 @@ import "./JugadorCard.css";
 
 function JugadorCard({ jugador }) {
   // Imagen de respaldo si la API no envía una foto
-  
+  const imagen =
+    jugador.photoUrl || "https://via.placeholder.com/200x250?text=Sin+Imagen";
 
   return (
     <div className="jugador-card">

@@ -1,4 +1,6 @@
-
+import { useEffect, useState } from "react";
+import JugadorCard from "./JugadorCard";
+import "./JugadorList.css";
 
 // Endpoint de la API
 const URL_API = "https://jugadores.up.railway.app/players";
