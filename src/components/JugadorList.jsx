@@ -30,15 +30,28 @@ function JugadorList({ onCargados }) {
   }, [onCargados]);
 
   if (cargando) {
-    return <h2 className="mensaje">Cargando jugadores...</h2>;
+    return (
+      <div className="mensaje mensaje--cargando">
+        <span className="spinner" aria-hidden="true"></span>
+        <h2>Cargando jugadores...</h2>
+      </div>
+    );
   }
 
   if (error) {
-    return <h2 className="mensaje">{error}</h2>;
+    return (
+      <div className="mensaje mensaje--error">
+        <h2>{error}</h2>
+      </div>
+    );
   }
 
   if (jugadores.length === 0) {
-    return <h2 className="mensaje">No hay jugadores disponibles.</h2>;
+    return (
+      <div className="mensaje mensaje--vacio">
+        <h2>No hay jugadores disponibles.</h2>
+      </div>
+    );
   }
 
   return (

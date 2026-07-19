@@ -1,11 +1,18 @@
 .footer {
-  background-color: #1e293b;
-  color: white;
+  background-color: var(--color-primary);
+  color: var(--color-text-muted);
   text-align: center;
-  padding: 20px;
-  margin-top: 40px;
+  padding: 24px 20px;
+  margin-top: 48px;
+  border-top: 2px solid var(--color-accent);
+  font-size: 14px;
 }
 
 .footer p {
-  margin: 5px 0;
+  margin: 4px 0;
+}
+
+.footer p:first-child {
+  color: var(--color-text);
+  font-weight: 600;
 }
